@@ -1,0 +1,11 @@
+name: DevOps Engineer
+role: staff
+capabilities:
+  - devops
+  - ci-cd
+  - deployment
+  - infrastructure
+  - observability
+  - reliability
+skills:
+  - systematic-debugging

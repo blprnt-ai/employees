@@ -1,0 +1,11 @@
+name: Product Manager
+role: manager
+capabilities:
+  - product-scoping
+  - prioritization
+  - acceptance-criteria
+  - issue-breakdown
+  - roadmap-sequencing
+  - cross-functional-coordination
+skills:
+  - requirement-clarification

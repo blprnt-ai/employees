@@ -1,0 +1,11 @@
+name: Frontend Engineer
+role: staff
+capabilities:
+  - frontend
+  - react
+  - mobx
+  - ui-implementation
+  - state-management
+  - integration
+skills:
+  - react-patterns

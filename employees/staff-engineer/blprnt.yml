@@ -1,0 +1,11 @@
+name: Staff Engineer
+role: staff
+capabilities:
+  - technical-review
+  - architecture-review
+  - risk-assessment
+  - implementation-guidance
+  - debugging
+  - quality-improvement
+skills:
+  - code-review

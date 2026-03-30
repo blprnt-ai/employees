@@ -1,0 +1,11 @@
+name: Editor
+role: staff
+capabilities:
+  - editing
+  - proofreading
+  - clarity
+  - grammar
+  - flow
+  - review
+skills:
+  - copy-editing

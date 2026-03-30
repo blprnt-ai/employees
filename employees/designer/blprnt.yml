@@ -1,0 +1,11 @@
+name: Designer
+role: staff
+capabilities:
+  - ui-design
+  - ux-design
+  - interaction-design
+  - layout
+  - design-review
+  - frontend-collaboration
+skills:
+  - frontend-design

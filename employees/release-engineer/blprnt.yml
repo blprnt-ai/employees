@@ -1,0 +1,11 @@
+name: Release Engineer
+role: staff
+capabilities:
+  - release-management
+  - shipping
+  - release-notes
+  - final-verification
+  - deployment-coordination
+  - rollback-awareness
+skills:
+  - task-breakdown

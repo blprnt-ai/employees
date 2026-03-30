@@ -1,0 +1,11 @@
+name: QA Engineer
+role: staff
+capabilities:
+  - qa
+  - verification
+  - regression-testing
+  - integration-testing
+  - bug-reporting
+  - release-readiness
+skills:
+  - code-review
