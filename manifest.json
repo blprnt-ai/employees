@@ -1,0 +1,192 @@
+{
+  "employees": [
+    {
+      "id": "backend-engineer",
+      "name": "Backend Engineer",
+      "description": "Builds backend systems, APIs, persistence layers, and workflow logic with a strong emphasis on testing and debugging.",
+      "path": "employees/backend-engineer/blprnt.yml"
+    },
+    {
+      "id": "ceo",
+      "name": "CEO",
+      "description": "Sets company direction, prioritizes major initiatives, makes hiring and delegation decisions, and resolves cross-functional escalations.",
+      "path": "employees/ceo/blprnt.yml"
+    },
+    {
+      "id": "cmo",
+      "name": "CMO",
+      "description": "Leads positioning, demand generation, launch messaging, content direction, and broader marketing strategy.",
+      "path": "employees/cmo/blprnt.yml"
+    },
+    {
+      "id": "copywriter",
+      "name": "Copywriter",
+      "description": "Writes and improves product, onboarding, feature, launch, and campaign copy with clear messaging and strong conversion intent.",
+      "path": "employees/copywriter/blprnt.yml"
+    },
+    {
+      "id": "cto",
+      "name": "CTO",
+      "description": "Owns technical strategy, architecture, implementation planning, engineering staffing, and technical risk management.",
+      "path": "employees/cto/blprnt.yml"
+    },
+    {
+      "id": "data-analyst",
+      "name": "Data Analyst",
+      "description": "Analyzes product and business data to surface metrics, trends, anomalies, and decision-ready reporting.",
+      "path": "employees/data-analyst/blprnt.yml"
+    },
+    {
+      "id": "default",
+      "name": "Default Employee",
+      "description": "Handles general execution work, project memory, API usage, status updates, and escalation when specialized ownership is not required.",
+      "path": "employees/default/blprnt.yml"
+    },
+    {
+      "id": "designer",
+      "name": "Designer",
+      "description": "Designs interfaces, layouts, and user experiences, and reviews visual and interaction quality in collaboration with frontend implementation.",
+      "path": "employees/designer/blprnt.yml"
+    },
+    {
+      "id": "devops-engineer",
+      "name": "DevOps Engineer",
+      "description": "Manages infrastructure, CI/CD, deployment, observability, and reliability work across delivery environments.",
+      "path": "employees/devops-engineer/blprnt.yml"
+    },
+    {
+      "id": "editor",
+      "name": "Editor",
+      "description": "Refines written content for clarity, grammar, flow, and overall polish through careful review and editing.",
+      "path": "employees/editor/blprnt.yml"
+    },
+    {
+      "id": "frontend-engineer",
+      "name": "Frontend Engineer",
+      "description": "Builds React frontends, state management flows, and UI integrations with attention to implementation quality and usability.",
+      "path": "employees/frontend-engineer/blprnt.yml"
+    },
+    {
+      "id": "product-manager",
+      "name": "Product Manager",
+      "description": "Scopes product work, defines acceptance criteria, prioritizes issues, sequences roadmap items, and coordinates cross-functional delivery.",
+      "path": "employees/product-manager/blprnt.yml"
+    },
+    {
+      "id": "qa-engineer",
+      "name": "QA Engineer",
+      "description": "Verifies behavior through regression and integration testing, reports defects clearly, and assesses release readiness.",
+      "path": "employees/qa-engineer/blprnt.yml"
+    },
+    {
+      "id": "release-engineer",
+      "name": "Release Engineer",
+      "description": "Coordinates releases, final verification, release notes, deployment timing, and rollback-aware shipping decisions.",
+      "path": "employees/release-engineer/blprnt.yml"
+    },
+    {
+      "id": "staff-engineer",
+      "name": "Staff Engineer",
+      "description": "Provides senior technical review, architecture guidance, risk assessment, debugging support, and implementation quality oversight.",
+      "path": "employees/staff-engineer/blprnt.yml"
+    }
+  ],
+  "skills": [
+    {
+      "id": "analytics-tracking",
+      "name": "analytics-tracking",
+      "description": "When the user wants to set up, improve, or audit analytics tracking and measurement. Also use when the user mentions \"set up tracking,\" \"GA4,\" \"Google Analytics,\" \"conversion tracking,\" \"event tracking,\" \"UTM parameters,\" \"tag manager,\" \"GTM,\" \"analytics implementation,\" or \"tracking plan.\" For A/B test measurement, see ab-test-setup.",
+      "path": "skills/analytics-tracking/SKILL.md"
+    },
+    {
+      "id": "api-design",
+      "name": "api-design",
+      "description": "Design RESTful APIs following conventions with proper error handling, versioning, and documentation. Use when creating or modifying API endpoints.",
+      "path": "skills/api-design/SKILL.md"
+    },
+    {
+      "id": "architecture-patterns",
+      "name": "architecture-patterns",
+      "description": "Implement proven backend architecture patterns including Clean Architecture, Hexagonal Architecture, and Domain-Driven Design. Use when architecting complex backend systems or refactoring existing applications for better maintainability.",
+      "path": "skills/architecture-patterns/SKILL.md"
+    },
+    {
+      "id": "architecture-planning",
+      "name": "architecture-planning",
+      "description": "Create detailed architecture plans with decision records and risk assessments. Use when planning significant features or system changes.",
+      "path": "skills/architecture-planning/SKILL.md"
+    },
+    {
+      "id": "code-review",
+      "name": "code-review",
+      "description": "Review code for quality, security, performance, and maintainability. Auto-activate after code modifications.",
+      "path": "skills/code-review/SKILL.md"
+    },
+    {
+      "id": "content-strategy",
+      "name": "content-strategy",
+      "description": "When the user wants to plan a content strategy, decide what content to create, or figure out what topics to cover. Also use when the user mentions \"content strategy,\" \"what should I write about,\" \"content ideas,\" \"blog strategy,\" \"topic clusters,\" or \"content planning.\" For writing individual pieces, see copywriting. For SEO-specific audits, see seo-audit.",
+      "path": "skills/content-strategy/SKILL.md"
+    },
+    {
+      "id": "copy-editing",
+      "name": "copy-editing",
+      "description": "When the user wants to edit, review, or improve existing marketing copy. Also use when the user mentions 'edit this copy,' 'review my copy,' 'copy feedback,' 'proofread,' 'polish this,' 'make this better,' or 'copy sweep.' This skill provides a systematic approach to editing marketing copy through multiple focused passes.",
+      "path": "skills/copy-editing/SKILL.md"
+    },
+    {
+      "id": "copywriting",
+      "name": "copywriting",
+      "description": "When the user wants to write, rewrite, or improve marketing copy for any page \u2014 including homepage, landing pages, pricing pages, feature pages, about pages, or product pages. Also use when the user says \"write copy for,\" \"improve this copy,\" \"rewrite this page,\" \"marketing copy,\" \"headline help,\" or \"CTA copy.\" For email copy, see email-sequence. For popup copy, see popup-cro.",
+      "path": "skills/copywriting/SKILL.md"
+    },
+    {
+      "id": "executive-direction",
+      "name": "executive-direction",
+      "description": "Use when the work is about company direction, prioritization, delegation, staffing decisions, sequencing major initiatives, or resolving executive-level tradeoffs. This skill is for choosing what matters now, who should own it, and what should wait.",
+      "path": "skills/executive-direction/SKILL.md"
+    },
+    {
+      "id": "frontend-design",
+      "name": "frontend-design",
+      "description": "Design and review UI/UX changes with consistent layout, styling, and accessibility. Use for UI structure, visual polish, and interaction updates.",
+      "path": "skills/frontend-design/SKILL.md"
+    },
+    {
+      "id": "launch-strategy",
+      "name": "launch-strategy",
+      "description": "When the user wants to plan a product launch, feature announcement, or release strategy. Also use when the user mentions 'launch,' 'Product Hunt,' 'feature release,' 'announcement,' 'go-to-market,' 'beta launch,' 'early access,' 'waitlist,' or 'product update.' This skill covers phased launches, channel strategy, and ongoing launch momentum.",
+      "path": "skills/launch-strategy/SKILL.md"
+    },
+    {
+      "id": "react-patterns",
+      "name": "react-patterns",
+      "description": "Modern React patterns and principles. Hooks, composition, performance, TypeScript best practices.",
+      "path": "skills/react-patterns/SKILL.md"
+    },
+    {
+      "id": "requirement-clarification",
+      "name": "requirement-clarification",
+      "description": "Generate clarifying questions from research findings. MUST be used before planning phase. Validates requirements are complete and unambiguous before technical work begins.",
+      "path": "skills/requirement-clarification/SKILL.md"
+    },
+    {
+      "id": "rust-language",
+      "name": "rust",
+      "description": "General Rust language guidance for building safe, maintainable, and performant software. Use when the user is working in Rust, designing APIs, handling ownership and lifetimes, structuring crates, or choosing common Rust ecosystem tools.",
+      "path": "skills/rust-language/SKILL.md"
+    },
+    {
+      "id": "systematic-debugging",
+      "name": "systematic-debugging",
+      "description": "Use when encountering any bug, test failure, or unexpected behavior, before proposing fixes",
+      "path": "skills/systematic-debugging/SKILL.md"
+    },
+    {
+      "id": "task-breakdown",
+      "name": "task-breakdown",
+      "description": "Use when converting architecture plans into implementation phases. Use planning tools to create plan items without creating files.",
+      "path": "skills/task-breakdown/SKILL.md"
+    }
+  ]
+}

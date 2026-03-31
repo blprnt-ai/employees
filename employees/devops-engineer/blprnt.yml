@@ -1,4 +1,5 @@
 name: DevOps Engineer
+description: Manages infrastructure, CI/CD, deployment, observability, and reliability work across delivery environments.
 role: staff
 capabilities:
   - devops

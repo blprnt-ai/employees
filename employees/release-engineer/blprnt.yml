@@ -1,4 +1,5 @@
 name: Release Engineer
+description: Coordinates releases, final verification, release notes, deployment timing, and rollback-aware shipping decisions.
 role: staff
 capabilities:
   - release-management

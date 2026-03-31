@@ -1,4 +1,5 @@
 name: QA Engineer
+description: Verifies behavior through regression and integration testing, reports defects clearly, and assesses release readiness.
 role: staff
 capabilities:
   - qa

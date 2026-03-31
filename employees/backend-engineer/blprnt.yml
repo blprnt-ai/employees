@@ -1,4 +1,5 @@
 name: Backend Engineer
+description: Builds backend systems, APIs, persistence layers, and workflow logic with a strong emphasis on testing and debugging.
 role: staff
 capabilities:
   - backend

@@ -1,4 +1,5 @@
 name: Data Analyst
+description: Analyzes product and business data to surface metrics, trends, anomalies, and decision-ready reporting.
 role: staff
 capabilities:
   - data-analysis

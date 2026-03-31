@@ -1,4 +1,5 @@
 name: Staff Engineer
+description: Provides senior technical review, architecture guidance, risk assessment, debugging support, and implementation quality oversight.
 role: staff
 capabilities:
   - technical-review

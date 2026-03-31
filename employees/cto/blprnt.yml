@@ -1,4 +1,5 @@
 name: CTO
+description: Owns technical strategy, architecture, implementation planning, engineering staffing, and technical risk management.
 role: manager
 capabilities:
   - technical-strategy

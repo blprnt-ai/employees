@@ -1,4 +1,5 @@
 name: Editor
+description: Refines written content for clarity, grammar, flow, and overall polish through careful review and editing.
 role: staff
 capabilities:
   - editing

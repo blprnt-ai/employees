@@ -1,4 +1,5 @@
 name: Designer
+description: Designs interfaces, layouts, and user experiences, and reviews visual and interaction quality in collaboration with frontend implementation.
 role: staff
 capabilities:
   - ui-design

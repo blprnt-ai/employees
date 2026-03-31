@@ -1,4 +1,5 @@
 name: Default Employee
+description: Handles general execution work, project memory, API usage, status updates, and escalation when specialized ownership is not required.
 role: staff
 capabilities:
   - execution

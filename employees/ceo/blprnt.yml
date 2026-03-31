@@ -1,4 +1,5 @@
 name: CEO
+description: Sets company direction, prioritizes major initiatives, makes hiring and delegation decisions, and resolves cross-functional escalations.
 role: ceo
 capabilities:
   - strategy
